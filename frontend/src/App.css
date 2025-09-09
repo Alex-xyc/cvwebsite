@@ -34,9 +34,29 @@
 }
 
 .card {
-  padding: 2em;
+  max-width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  
 }
 
 .read-the-docs {
   color: #888;
+}
+
+.image-button{
+  display: flex;
+  align-items: center;
+  padding: 10px 32px;
+  cursor: pointer;
+  justify-content: center;
+  margin: auto;
+  height: 10px;
+  width: 10px;
+  scale: 20%;
+
+}
+
+.image-button img{
+  vertical-align: middle;
 }
